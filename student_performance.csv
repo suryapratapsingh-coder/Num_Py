@@ -1,0 +1,16 @@
+Student_ID,Name,Gender,Age,Class,Maths,Science,English,Attendance_Percent,Study_Hours,Final_Result
+101,Aarav,M,16,10,78,72,75,88,3,Pass
+102,Ananya,F,15,10,85,80,82,92,4,Pass
+103,Rohit,M,16,10,45,50,48,70,1,Fail
+104,Priya,F,15,10,90,92,88,95,5,Pass
+105,Kunal,M,17,10,60,58,62,75,2,Pass
+106,Neha,F,16,10,35,40,38,60,1,Fail
+107,Rahul,M,15,10,70,68,72,85,3,Pass
+108,Pooja,F,16,10,88,85,90,93,4,Pass
+109,Amit,M,17,10,52,55,50,72,2,Fail
+110,Simran,F,15,10,95,94,96,98,6,Pass
+111,Vikas,M,16,10,66,64,68,80,3,Pass
+112,Kriti,F,15,10,48,46,50,65,2,Fail
+113,Arjun,M,17,10,82,78,80,90,4,Pass
+114,Riya,F,16,10,74,76,72,85,3,Pass
+115,Mohit,M,15,10,30,35,32,55,1,Fail
